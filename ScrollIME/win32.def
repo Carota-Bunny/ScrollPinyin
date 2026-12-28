@@ -1,0 +1,5 @@
+EXPORTS
+    DllGetClassObject=DllGetClassObject@12
+    DllCanUnloadNow=DllCanUnloadNow@0
+    ScrollProbe=ScrollProbe@4
+    ScrollProfile=ScrollProfile@8
